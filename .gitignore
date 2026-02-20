@@ -1,0 +1,38 @@
+# R 프로젝트 관련
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Shiny 배포 관련
+rsconnect/
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# 임시 파일
+*.tmp
+*.temp
+*~
+
+# R 패키지 개발
+*.tar.gz
+*.Rcheck/
+vignettes/*.html
+vignettes/*.pdf
+
+# 로그 파일
+*.log
+
+# 데이터 백업
+*.bak
+*.backup
+
+# IDE 관련
+.vscode/
+.idea/
